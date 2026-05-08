@@ -1,0 +1,52 @@
+# depslib dependency file v1.0
+1626701257 source:c:\users\lunaf\desktop\tup 1° cuat\materias\laboratorio 1\tp20\main.cpp
+	<iostream>
+	<cstdlib>
+	<time.h>
+	<cstring>
+	"funciones.h"
+
+1626786220 c:\users\lunaf\desktop\tup 1° cuat\materias\laboratorio 1\tp20\funciones.h
+	<cstdlib>
+	<cstdio>
+	<ctime>
+
+1626701257 source:c:\users\lunaf\documents\tup 1° cuat\materias\laboratorio 1\13- trabajo práctico integrador\tp20\tp integrador (entregado)\main.cpp
+	<iostream>
+	<cstdlib>
+	<time.h>
+	<cstring>
+	"funciones.h"
+
+1639346158 c:\users\lunaf\documents\tup 1° cuat\materias\laboratorio 1\13- trabajo práctico integrador\tp20\tp integrador (entregado)\funciones.h
+	<cstdlib>
+	<cstdio>
+	<ctime>
+
+1778110425 source:e:\guardar\ordenar\tup 1° cuat\materias\laboratorio 1\13- trabajo práctico integrador\tp20\tp integrador (entregado)\main.cpp
+	<iostream>
+	<cstdlib>
+	<time.h>
+	<cstring>
+	"funciones.h"
+	"rlutil.h"
+
+1639346158 e:\guardar\ordenar\tup 1° cuat\materias\laboratorio 1\13- trabajo práctico integrador\tp20\tp integrador (entregado)\funciones.h
+	<cstdlib>
+	<cstdio>
+	<ctime>
+
+1571584339 e:\guardar\ordenar\tup 1° cuat\materias\laboratorio 1\13- trabajo práctico integrador\tp20\tp integrador (entregado)\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+

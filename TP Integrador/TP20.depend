@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1626701257 source:c:\users\lunaf\desktop\tup 1° cuat\materias\laboratorio 1\tp20\main.cpp
+	<iostream>
+	<cstdlib>
+	<time.h>
+	<cstring>
+	"funciones.h"
+
+1626786220 c:\users\lunaf\desktop\tup 1° cuat\materias\laboratorio 1\tp20\funciones.h
+	<cstdlib>
+	<cstdio>
+	<ctime>
+
+1626686856 source:c:\users\lunaf\desktop\tp integrador\tp integrador\main.cpp
+	<iostream>
+	<cstdlib>
+	<time.h>
+	<cstring>
+	"funciones.h"
+
+1626787793 c:\users\lunaf\desktop\tp integrador\tp integrador\funciones.h
+	<cstdlib>
+	<cstdio>
+	<ctime>
+
